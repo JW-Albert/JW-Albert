@@ -56,6 +56,7 @@ I focus on applying **AI to real-world manufacturing and semiconductor testing**
 ![LiteLLM](https://img.shields.io/badge/LiteLLM-6B46C1?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)  
 ![Jetson Orin](https://img.shields.io/badge/Jetson_Orin-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![RTX 4060 Ti 16G OC](https://img.shields.io/badge/RTX_4060_Ti_16G_OC-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![L40S](https://img.shields.io/badge/L40S-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![DGX Spark](https://img.shields.io/badge/DGX_Spark-76B900?style=flat-square&logo=nvidia&logoColor=white)
 
