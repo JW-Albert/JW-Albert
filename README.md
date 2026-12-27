@@ -21,9 +21,9 @@
 > 🚀 Founder @ [Prisvalis LTD.](https://www.prisvalis.com/) | 算力有限公司 創辦人  
 > 🌏 Based in Taichung, Taiwan · Working in Hukou, Hsinchu County | 位於台灣台中 · 工作於新竹湖口
 
-I focus on applying **AI to real-world manufacturing and semiconductor testing**. I've learned that an AI model only creates value once it fits into real engineering workflows, so I care about both the model and the system around it. I plan to pursue a master's degree abroad and keep growing in **industrial AI and AI systems**.
+I focus on applying **AI to real-world manufacturing, semiconductor testing, and embedded systems**. I've learned that an AI model only creates value once it fits into real engineering workflows, so I care about both the model and the system around it. I plan to pursue a master's degree abroad and keep growing in **industrial AI, AI systems, and embedded applications**.
 
-我專注於將 **AI 應用於實際的製造與半導體測試場域**。我體會到 AI 模型唯有真正融入實際工程流程才能創造價值，因此同時重視模型本身與其背後的系統。未來計畫出國攻讀碩士，持續深耕**工業 AI 與 AI 系統**領域。
+我專注於將 **AI 應用於實際的製造、半導體測試與嵌入式場域**。我體會到 AI 模型唯有真正融入實際工程流程才能創造價值，因此同時重視模型本身與其背後的系統。未來計畫出國攻讀碩士，持續深耕**工業 AI、AI 系統與嵌入式應用**領域。
 
 ---
 
@@ -137,7 +137,12 @@ I focus on applying **AI to real-world manufacturing and semiconductor testing**
 
 🔬 **FCU Intelligent Systems Laboratory** | 逢甲大學 智慧系統實驗室 — Prognostics and Health Management (PHM)
 
-- **Undergraduate thesis:** UAV motor fault detection with **open-set recognition**, aiming to identify fault types never seen during training | **畢業專題：** 以開放集辨識（Open-Set Recognition）進行無人機馬達故障偵測，辨識訓練階段從未出現過的故障類型
+**Undergraduate Thesis** | 畢業專題  
+📄 *Deep learning based approaches for drone motors unknown faults detection*  
+👨‍🏫 Advisor: Prof. Yuan-Jen Chang | 指導教授：張淵仁
+
+- Using **open-set recognition** to identify drone motor fault types never seen during training
+- 以**開放集辨識（Open-Set Recognition）** 進行無人機馬達故障偵測，辨識訓練階段從未出現過的故障類型
 
 ---
 
@@ -169,8 +174,11 @@ I focus on applying **AI to real-world manufacturing and semiconductor testing**
 
 ## Interests | 興趣愛好
 
-- 📻 **Amateur Radio** | 業餘無線電 — Licensed operator, Motorola P6600 / P6620 / SL2M
-- 📷 **Photography** | 攝影 — Sony A7CII enthusiast
+- 📻 **Amateur Radio** | 業餘無線電 — Licensed operator, Call Sign: BX7ADG, DMR ID: 4660200
+- 📷 **Photography** | 攝影
+- ✈️ **Travel** | 旅遊
+- 🛩️ **Flight Simulation** | 模擬飛行
+- 🚑 **Emergency Medical Technician** | 緊急救護技術員 — EMT-1
 
 ---
 
