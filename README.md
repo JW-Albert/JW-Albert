@@ -1,201 +1,98 @@
-<div align="center">
+# Albert Wang
 
-# Hi, I'm Albert Wang 👋 | 嗨，我是王建葦
+[中文版](#中文)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Industrial+AI+%26+AI+Systems;LLM+Application+Developer;Backend+Engineer;Always+Learning..." alt="Typing SVG" />
+I build data and backend systems for manufacturing: sensor acquisition, equipment monitoring, and LLM tools that engineers can use in their existing workflow.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=JW-Albert&color=3B82F6&style=flat-square)](https://github.com/JW-Albert)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-JW--Albert-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jw-albert/)
-[![Website](https://img.shields.io/badge/Website-jw--albert.tw-3B82F6?style=flat-square&logo=googlechrome)](https://www.jw-albert.tw/)
-[![Email](https://img.shields.io/badge/Email-albert%40mail.jw--albert.tw-EA4335?style=flat-square&logo=gmail)](mailto:albert@mail.jw-albert.tw)
+[Website](https://www.jw-albert.tw/) · [LinkedIn](https://www.linkedin.com/in/jw-albert/) · [albert@mail.jw-albert.tw](mailto:albert@mail.jw-albert.tw)
 
-</div>
+## Selected projects
 
----
+- [daq-mq-bridge](https://github.com/JW-Albert/daq-mq-bridge): reads multi-channel signals from NI hardware or a simulator, sends them through RabbitMQ, and stores them as Parquet.
+- [prowavedaq-monitor](https://github.com/JW-Albert/prowavedaq-monitor): reads a Modbus RTU vibration sensor, plots a downsampled live waveform in the browser, and writes samples to CSV or SQL.
+- [DOCX-to-XML-to-MD](https://github.com/JW-Albert/DOCX-to-XML-to-MD): converts Word and PowerPoint files to Markdown with images, using only the Python standard library.
+- [astro-blog](https://github.com/JW-Albert/astro-blog): source of my bilingual website, built with Astro and deployed on Cloudflare Workers.
 
-## About Me | 關於我
+## Experience
 
-> 🎓 **Feng Chia University, Information Engineering** | 逢甲大學 資訊工程學系  
-> 💼 Corporate Intern @ ARDENTEC — Test Intelligent Integration (TII) | 欣銓科技 測試智慧整合課 企業實習生  
-> 🔬 Researcher @ FCU Intelligent Systems Laboratory | 逢甲大學 智慧系統實驗室  
-> 🚀 Founder @ [Prisvalis LTD.](https://www.prisvalis.com/) | 算力有限公司 創辦人  
-> 🌏 Based in Taichung, Taiwan · Working in Hukou, Hsinchu County | 位於台灣台中 · 工作於新竹湖口
+**Corporate intern, semiconductor testing** (Sep 2026 – present)
 
-I focus on applying **AI to real-world manufacturing, semiconductor testing, and embedded systems**. I've learned that an AI model only creates value once it fits into real engineering workflows, so I care about both the model and the system around it. I plan to pursue a master's degree abroad and keep growing in **industrial AI, AI systems, and embedded applications**.
+- Working on test technology integration.
+- Developing an LLM-based tool that lets test engineers query and trace test data by chat.
 
-我專注於將 **AI 應用於實際的製造、半導體測試與嵌入式場域**。我體會到 AI 模型唯有真正融入實際工程流程才能創造價值，因此同時重視模型本身與其背後的系統。未來計畫出國攻讀碩士，持續深耕**工業 AI、AI 系統與嵌入式應用**領域。
+**Founder, [Prisvalis LTD.](https://www.prisvalis.com/)**
 
----
+- Provides operations and development services for small businesses.
 
-## Tech Stack | 技術棧
+**Backend system engineer** (Oct 2024 – Dec 2025)
 
-### Languages | 程式語言
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+- Built backend services for predictive maintenance and equipment monitoring.
+- Integrated anomaly detection models into production services.
+- Deployed edge computing with AWS Greengrass.
+- Integrated National Instruments sensors with Python and C++.
 
-### Frameworks & Libraries | 框架與函式庫
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+## Research
 
-### AI / LLM Serving & Hardware | AI 與 LLM 部署及硬體
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square)
-![LiteLLM](https://img.shields.io/badge/LiteLLM-6B46C1?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)  
-![Jetson Orin](https://img.shields.io/badge/Jetson_Orin-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![RTX 4060 Ti 16G OC](https://img.shields.io/badge/RTX_4060_Ti_16G_OC-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![L40S](https://img.shields.io/badge/L40S-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![DGX Spark](https://img.shields.io/badge/DGX_Spark-76B900?style=flat-square&logo=nvidia&logoColor=white)
+Undergraduate thesis: *Deep learning based approaches for drone motors unknown faults detection*. It uses open-set recognition to identify motor faults that were not in the training data.
 
-### Cloud & Infrastructure | 雲端與基礎架構
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+I study information engineering in Taichung, Taiwan, and plan to pursue a master's degree abroad.
 
-### Databases | 資料庫
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## Tools I use
 
-### IoT & Embedded | 物聯網與嵌入式
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Modbus](https://img.shields.io/badge/Modbus-1A4D8F?style=flat-square)
+- **Languages:** Python, C, C++, TypeScript, JavaScript, Go, Java, PHP, SQL
+- **Web:** Flask, Django, Vue, React, Astro
+- **AI:** Ollama, vLLM, LiteLLM, Model Context Protocol
+- **Infrastructure:** AWS, Terraform, Docker, Cloudflare, Linux, Proxmox, RabbitMQ, n8n
+- **Databases:** MariaDB, MySQL, PostgreSQL
+- **Hardware:** National Instruments DAQ, Modbus, Raspberry Pi, ESP32, Jetson Orin
 
-### Data Acquisition | 資料擷取
-![National Instruments](https://img.shields.io/badge/National_Instruments-FFD200?style=flat-square)
+## GitHub activity
 
-### Tools & Practices | 開發工具
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+<img height="160" src="./profile/stats.svg" alt="GitHub activity summary for JW-Albert" /> <img height="160" src="./profile/top-langs.svg" alt="Most used languages in JW-Albert's repositories" />
+
+Language shares include vendor headers and libraries stored in some repositories.
+
+## Outside work
+
+Licensed amateur radio operator, EMT-1, photography, travel, and flight simulation.
 
 ---
 
-## Experience | 工作經歷
+## 中文
 
-<table>
-<tr>
-<td>
+我是王建葦。我為製造現場開發資料與後端系統，包含感測器資料採集、設備監控，以及工程師能在既有流程中使用的 LLM 工具。
 
-**Corporate Intern** | 企業實習生  
-🏢 ARDENTEC Corporation · Test Intelligent Integration (TII) | 欣銓科技股份有限公司 測試智慧整合課  
-📅 Sep 2026 – Present
+### 代表專案
 
-- Working on **intelligent test technology integration** | 負責智慧測試技術整合
-- Developing an **LLM-integrated STDF analysis platform** that lets Product Test Engineers (PTE) query and trace STDF test data through a conversational chat interface | 開發結合 LLM 的 STDF 分析平台，讓產品測試工程師（PTE）透過對話式介面查詢與追溯 STDF 測試資料
+- [daq-mq-bridge](https://github.com/JW-Albert/daq-mq-bridge)：從 NI 硬體或模擬器讀取多通道訊號，經 RabbitMQ 傳送並存成 Parquet。
+- [prowavedaq-monitor](https://github.com/JW-Albert/prowavedaq-monitor)：讀取 Modbus RTU 振動感測器，在瀏覽器顯示降頻後的即時波形，並將樣本寫入 CSV 或 SQL。
+- [DOCX-to-XML-to-MD](https://github.com/JW-Albert/DOCX-to-XML-to-MD)：把 Word 與 PowerPoint 轉成 Markdown 並匯出圖片，只使用 Python 標準函式庫。
+- [astro-blog](https://github.com/JW-Albert/astro-blog)：我的雙語個人網站原始碼，使用 Astro，部署於 Cloudflare Workers。
 
-</td>
-</tr>
-<tr>
-<td>
+### 經歷
 
-**Founder** | 創辦人  
-🏢 [Prisvalis LTD.](https://www.prisvalis.com/) | 算力有限公司 · Taichung  
-🌐 [prisvalis.com](https://www.prisvalis.com/)
+**半導體測試企業實習生**（2026 年 9 月至今）
 
-- Provides business operations and development services for small businesses | 為小型企業提供營運與發展服務
-- Planning to expand into **embedded systems and IoT prototyping** | 計畫拓展至嵌入式系統與物聯網原型開發
+- 參與測試技術整合。
+- 開發 LLM 工具，讓測試工程師以對話方式查詢與追溯測試資料。
 
-</td>
-</tr>
-<tr>
-<td>
+**[算力有限公司](https://www.prisvalis.com/)創辦人**
 
-**Backend System Engineer** | 後端系統工程師  
-🏢 imCloud Co., Ltd. — FCU IMS Laboratory  
-📅 Oct 2024 – Dec 2025
+- 為小型企業提供營運與開發服務。
 
-- Built backend infrastructure for **PHM predictive maintenance** and **real-time equipment monitoring** | 建置預測性維護（PHM）與即時設備監控的後端基礎架構
-- Integrated **anomaly detection models** into production services | 將異常偵測模型整合至正式環境服務
-- Deployed **edge computing** solutions with AWS Greengrass | 以 AWS Greengrass 部署邊緣運算解決方案
-- Integrated **National Instruments (NI)** sensors using Python and C++ | 使用 Python 與 C++ 整合 NI 感測器
+**後端系統工程師**（2024 年 10 月至 2025 年 12 月）
 
-</td>
-</tr>
-</table>
+- 建置預測性維護與設備監控的後端服務。
+- 將異常偵測模型整合到正式環境。
+- 以 AWS Greengrass 部署邊緣運算。
+- 使用 Python 與 C++ 整合 NI 感測器。
 
----
+### 研究
 
-## Research | 研究
+畢業專題以開放集辨識偵測無人機馬達故障，目標是辨識訓練資料中沒有出現過的故障類型。
 
-🔬 **FCU Intelligent Systems Laboratory** | 逢甲大學 智慧系統實驗室 — Prognostics and Health Management (PHM)
+我目前就讀資訊工程學系，位於台中，計畫出國攻讀碩士。
 
-**Undergraduate Thesis** | 畢業專題  
-📄 *Deep learning based approaches for drone motors unknown faults detection*  
-👨‍🏫 Advisor: Prof. Yuan-Jen Chang | 指導教授：張淵仁
+### 工作之外
 
-- Using **open-set recognition** to identify drone motor fault types never seen during training
-- 以**開放集辨識（Open-Set Recognition）** 進行無人機馬達故障偵測，辨識訓練階段從未出現過的故障類型
-
----
-
-## Specialized Areas | 專業領域
-
-| Area | Description |
-|------|-------------|
-| 🧠 **LLM Applications** | LLM-integrated STDF analysis & conversational test-data tracing 結合 LLM 的 STDF 分析與對話式測試資料追溯 |
-| 🔍 **Anomaly Detection** | Open-set fault recognition & anomaly detection models in production 開放集故障辨識與異常偵測模型部署 |
-| 🏭 **PHM / Industrial IoT** | Predictive maintenance & fault prediction for manufacturing equipment 製造業設備預測維護與故障偵測 |
-| ☁️ **Cloud Infrastructure** | AWS (EC2, S3, IoTCore, Greengrass), Cloudflare Tunnel & WARP AWS 雲端服務與 Cloudflare 網路管理 |
-| 🔌 **Edge Computing** | Developing and deploying edge computing solutions 邊緣運算解決方案開發與部署 |
-| 🔒 **Network Security** | Network security measures, monitoring, and best practices 網路安全措施、監控與最佳實踐 |
-| 📡 **Sensor Integration** | National Instruments (NI) sensor integration with Python & C++ NI 感測器整合開發 |
-| 🤖 **AI / Agentic Tooling** | Building MCP (Model Context Protocol) servers & agentic automation 建構 MCP 伺服器與代理式自動化工具 |
-
----
-
-## GitHub Stats | GitHub 統計
-
-<div align="center">
-
-<img height="160" src="./profile/stats.svg" alt="GitHub Stats" />
-<img height="160" src="./profile/top-langs.svg" alt="Top Languages" />
-
-</div>
-
----
-
-## Interests | 興趣愛好
-
-- 📻 **Amateur Radio** | 業餘無線電 — Licensed operator, Call Sign: BX7ADG, DMR ID: 4660200
-- 📷 **Photography** | 攝影
-- ✈️ **Travel** | 旅遊
-- 🛩️ **Flight Simulation** | 模擬飛行
-- 🚑 **Emergency Medical Technician** | 緊急救護技術員 — EMT-1
-
----
-
-## Let's Connect | 聯絡我
-
-<div align="center">
-
-[![Website](https://img.shields.io/badge/Website-jw--albert.tw-3B82F6?style=for-the-badge&logo=googlechrome)](https://www.jw-albert.tw/)
-[![Email](https://img.shields.io/badge/Email-albert%40mail.jw--albert.tw-EA4335?style=for-the-badge&logo=gmail)](mailto:albert@mail.jw-albert.tw)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-JW--Albert-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/jw-albert/)
-
-</div>
-
----
-
-<div align="center">
-  <i>Open to collaboration and new opportunities | 歡迎合作與新的機會 🚀</i>
-</div>
+業餘無線電持證人員、EMT-1 緊急救護技術員，也喜歡攝影、旅行與模擬飛行。
